@@ -1,0 +1,120 @@
+{
+  "username": "RushikeshKevale",
+  "displayName": "Rushikesh Kevale",
+  "headerName": "RUSHIKESH",
+  "role": "Developer building full-stack & cloud apps",
+  "location": "India",
+  "about": [
+    {
+      "message": "building an animated contribution-square profile README",
+      "date": "today"
+    },
+    {
+      "message": "exploring cloud tooling across Docker, AWS, and GCP",
+      "date": "this week"
+    },
+    {
+      "message": "setting up a clean dev stack with Node.js, Python, and Java",
+      "date": "last month"
+    },
+    {
+      "message": "init: joined GitHub as RushikeshKevale",
+      "date": "Aug 2026"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "React", "slug": "react" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Python", "slug": "python" },
+    { "name": "Java", "slug": "openjdk" },
+    { "name": "Maven", "slug": "apachemaven" },
+    { "name": "Gradle", "slug": "gradle" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" },
+    { "name": "AWS", "slug": "amazonwebservices" },
+    { "name": "Google Cloud", "slug": "googlecloud" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Postman", "slug": "postman" },
+    { "name": "Zsh", "slug": "zsh" }
+  ],
+  "projects": [
+    {
+      "name": "RushikeshKevale",
+      "url": "https://github.com/RushikeshKevale/RushikeshKevale",
+      "description": "Animated contribution-square profile README powered by SVGs and GitHub Actions.",
+      "language": "JavaScript",
+      "tags": ["svg", "github-actions", "nodejs"]
+    },
+    {
+      "name": "web-app-starter",
+      "url": "https://github.com/RushikeshKevale?tab=repositories",
+      "description": "Starter slot — swap with your featured frontend or full-stack repo in config.json.",
+      "language": "TypeScript",
+      "tags": ["react", "starter"]
+    },
+    {
+      "name": "cloud-lab",
+      "url": "https://github.com/RushikeshKevale?tab=repositories",
+      "description": "Starter slot — swap with a Docker, AWS, or Google Cloud automation repo.",
+      "language": "Python",
+      "tags": ["docker", "cloud"]
+    },
+    {
+      "name": "java-service",
+      "url": "https://github.com/RushikeshKevale?tab=repositories",
+      "description": "Starter slot — swap with a Java 21 API, Maven, or Gradle project.",
+      "language": "Java",
+      "tags": ["java", "api"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "sublabel": "Add handle",
+      "url": "https://instagram.com/",
+      "slug": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "sublabel": "@RushikeshKevale",
+      "url": "https://github.com/RushikeshKevale",
+      "slug": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "sublabel": "Add profile",
+      "url": "https://www.linkedin.com/",
+      "slug": "linkedin"
+    },
+    {
+      "label": "Email",
+      "sublabel": "rushikeshkevale29@gmail.com",
+      "url": "mailto:rushikeshkevale29@gmail.com",
+      "slug": "mail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "bg": "#FBF3EC",
+      "border": "#EAD3CC",
+      "surface": "#F4E7E1",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "accent": "#E1141A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "bg": "#140A0B",
+      "border": "#2E1A1C",
+      "surface": "#1D1012",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "accent": "#E1141A",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  },
+  "avatar": "profile/avatar.jpg"
+}
